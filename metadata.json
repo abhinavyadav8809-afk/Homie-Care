@@ -1,0 +1,8 @@
+{
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ],
+  "name": "Homie Care - Bihar & Jharkhand",
+  "description": "The trusted home services booking app for Bihar and Jharkhand. Expert technicians for AC, Plumbing, and more in Patna, Ranchi, Jamshedpur, and beyond."
+}
